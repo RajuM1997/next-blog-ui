@@ -13,6 +13,7 @@ export default function ErrorPage({
   useEffect(() => {
     console.error(error);
   }, [error]);
+  console.log(error);
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center bg-gray-50 px-4">
